@@ -1,0 +1,496 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile &amp; Account Settings — Shiv HomeService</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="941ec3cddc1b12d5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#760009',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#991B1B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#9B4500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFE2D5',
+        'light-on-secondary-container': '#532200',
+        'light-tertiary': '#003A5C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F6',
+        'light-on-background': '#1B1C1A',
+        'light-surface': '#FBF9F6',
+        'light-surface-dim': '#DBDAD7',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F0',
+        'light-surface-container': '#EFEEEB',
+        'light-surface-container-high': '#EAE8E5',
+        'light-surface-container-highest': '#E4E2DF',
+        'light-on-surface': '#1B1C1A',
+        'light-surface-variant': '#FEDAD6',
+        'light-on-surface-variant': '#59413E',
+        'light-outline': '#8D706D',
+        'light-outline-variant': '#E1BFBB',
+        'light-inverse-surface': '#30312F',
+        'light-inverse-on-surface': '#F2F0ED',
+        'dark-primary': '#FFB4AC',
+        'dark-on-primary': '#690007',
+        'dark-primary-container': '#991B1B',
+        'dark-on-primary-container': '#FFAAA1',
+        'dark-secondary': '#FFB68E',
+        'dark-on-secondary': '#532200',
+        'dark-secondary-container': '#AB4C00',
+        'dark-on-secondary-container': '#FFE2D5',
+        'dark-tertiary': '#94CCFF',
+        'dark-on-tertiary': '#003352',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131412',
+        'dark-on-background': '#E4E2DF',
+        'dark-surface': '#131412',
+        'dark-surface-dim': '#131412',
+        'dark-surface-bright': '#393938',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1A',
+        'dark-surface-container': '#1F201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#343533',
+        'dark-on-surface': '#E4E2DF',
+        'dark-surface-variant': '#59413E',
+        'dark-on-surface-variant': '#E1BFBB',
+        'dark-outline': '#A88A86',
+        'dark-outline-variant': '#59413E',
+        'dark-inverse-surface': '#E4E2DF',
+        'dark-inverse-on-surface': '#30312F',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '6px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.015em', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0em', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.01em', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.02em', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=Instrument+Sans:wght@400;500;600&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Compact Header (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../home-catalog/HomeAndServiceCatalog.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+          <span class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">home_repair_service</span>
+          </span>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface leading-none">Shiv HomeService</span>
+            <span data-design-text-token="label-sm" class="hidden sm:block font-label text-label-sm text-light-on-surface-variant">Plumbing · Electrical · Carpentry</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="../home-catalog/HomeAndServiceCatalog.html#catalog" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">Services</a>
+          <a href="../home-catalog/HomeAndServiceCatalog.html#trades" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">Trades</a>
+          <a href="../home-catalog/HomeAndServiceCatalog.html#crew" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">Our Crew</a>
+          <a href="../home-catalog/HomeAndServiceCatalog.html#warranty" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">Warranty</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <div class="hidden sm:flex items-center gap-gutter-xs">
+            <!-- COMPONENT: badge-dot -->
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Technicians on duty" class="inline-block w-2.5 h-2.5 rounded-full bg-success"></span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">3 crews on duty</span>
+          </div>
+
+          <!-- COMPONENT: button-primary -->
+          <a href="../home-catalog/HomeAndServiceCatalog.html#catalog" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="shrink-0 inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-lg">Book Visit</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 bg-light-surface">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-xl">
+
+        <!-- Identity Header -->
+        <section class="rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-lg">
+          <div class="flex items-center gap-gutter-md">
+            <div class="w-14 h-14 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md">AK</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Ananya Kulkarni</h1>
+                <!-- COMPONENT: badge-success -->
+                <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-success text-on-success font-body text-label-sm">
+                  <span data-design-text-token="label-sm">Verified Homeowner</span>
+                </span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ananya.kulkarni@mail.in · +91 98204 77412 · Member since Mar 2025</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-md shrink-0">
+            <div class="flex flex-col sm:items-end">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">6 Visits</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">2 active warranties</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Main 12-Column Settings Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left Column: Saved Addresses & Active Warranties (4 cols) -->
+          <div class="lg:col-span-4 flex flex-col gap-gutter-xl">
+
+            <!-- Saved Service Addresses -->
+            <section class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Saved Addresses</h2>
+                <button type="button" onclick="toggleAddAddress()" class="inline-flex items-center gap-1 text-light-primary font-body text-label-lg hover:underline">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+                  <span data-design-text-token="label-lg">Add</span>
+                </button>
+              </header>
+
+              <div id="address-list" class="flex flex-col gap-gutter-sm">
+                <label class="address-card rounded border border-light-primary bg-light-surface-container-low p-gutter-md flex items-start gap-gutter-sm cursor-pointer">
+                  <input type="radio" name="default-address" checked onchange="highlightAddress(this)" class="mt-1 text-light-primary focus:ring-light-primary">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <div class="flex items-center gap-gutter-xs">
+                      <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Home</span>
+                      <span data-design-text-token="label-sm" class="px-1.5 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Default</span>
+                    </div>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Flat 402, Shanti Residency, Sector 14</span>
+                  </div>
+                </label>
+
+                <label class="address-card rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-start gap-gutter-sm cursor-pointer hover:border-light-outline">
+                  <input type="radio" name="default-address" onchange="highlightAddress(this)" class="mt-1 text-light-primary focus:ring-light-primary">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Parents&#39; Flat</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">18B, Gulmohar Enclave, Kothrud</span>
+                  </div>
+                </label>
+              </div>
+
+              <!-- Add Address Inline Form -->
+              <form id="add-address-form" onsubmit="saveNewAddress(event)" class="hidden pt-gutter-sm border-t border-light-outline-variant flex flex-col gap-gutter-sm" hidden>
+                <input id="new-addr-label" type="text" required placeholder="Label (e.g. Studio)" class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                <input id="new-addr-line" type="text" required placeholder="Flat, Building &amp; Locality" class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                <div class="flex items-center justify-end gap-gutter-xs">
+                  <button type="button" onclick="toggleAddAddress()" class="px-gutter-md py-2 rounded border border-light-outline text-light-on-surface font-body text-label-lg">Cancel</button>
+                  <button type="submit" class="px-gutter-md py-2 rounded bg-light-primary text-light-on-primary font-body text-label-lg">Save Address</button>
+                </div>
+              </form>
+            </section>
+
+            <!-- Active 90-Day Warranties -->
+            <section class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between gap-gutter-sm">
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Active Warranties</h2>
+                <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">verified_user</span>
+              </header>
+
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-xs">
+                    <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Tap, Mixer &amp; Valve Repair</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-success shrink-0">Active</span>
+                  </div>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Completed Dec 12 · Valid until Mar 12, 2027</span>
+                </div>
+
+                <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center justify-between gap-gutter-xs">
+                    <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">MCB &amp; Switchboard Repair</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-success shrink-0">Active</span>
+                  </div>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Completed Nov 06 · Valid until Feb 04, 2027</span>
+                </div>
+              </div>
+            </section>
+
+          </div>
+
+          <!-- Right Column: Account Settings Forms (8 cols) -->
+          <div class="lg:col-span-8 flex flex-col gap-gutter-xl">
+
+            <!-- Personal Details -->
+            <section class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-xl flex flex-col gap-gutter-lg">
+              <header class="border-b border-light-outline-variant pb-gutter-md flex items-center justify-between gap-gutter-md">
+                <div>
+                  <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Personal Details</h2>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Used by technicians for arrival calls and digital warranty invoices.</p>
+                </div>
+                <span id="profile-saved-pill" class="hidden px-2.5 py-1 rounded-sm bg-success text-on-success font-label text-label-sm" hidden>Saved</span>
+              </header>
+
+              <form onsubmit="saveProfile(event)" class="flex flex-col gap-gutter-md">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="profile-name" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Full Name</label>
+                    <input id="profile-name" type="text" value="Ananya Kulkarni" required class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="profile-phone" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Mobile Number</label>
+                    <input id="profile-phone" type="tel" value="+91 98204 77412" required class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="profile-email" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Email Address</label>
+                    <input id="profile-email" type="email" value="ananya.kulkarni@mail.in" required class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <label for="profile-window" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Preferred Arrival Window</label>
+                    <select id="profile-window" class="rounded border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-light-primary">
+                      <option>Morning · 9:30 AM – 11:00 AM</option>
+                      <option selected>Afternoon · 2:30 PM – 4:00 PM</option>
+                      <option>Evening · 5:00 PM – 6:30 PM</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="pt-gutter-sm flex justify-end">
+                  <button type="submit" class="px-gutter-lg py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg">Save Profile</span>
+                  </button>
+                </div>
+              </form>
+            </section>
+
+            <!-- Notifications & Payment Preferences -->
+            <section class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-xl flex flex-col gap-gutter-lg">
+              <header class="border-b border-light-outline-variant pb-gutter-md">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Visit Alerts &amp; Payment</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Control how Shiv HomeService contacts you on visit days and your default checkout method.</p>
+              </header>
+
+              <div class="flex flex-col gap-gutter-md">
+                <label class="flex items-center justify-between gap-gutter-md py-gutter-xs cursor-pointer">
+                  <div class="flex flex-col">
+                    <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">15-Min Technician Arrival SMS &amp; WhatsApp</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Receive technician name, ID, and live arrival ETA before dispatch.</span>
+                  </div>
+                  <input type="checkbox" checked class="w-5 h-5 rounded-sm border-light-outline text-light-primary focus:ring-light-primary shrink-0">
+                </label>
+
+                <label class="flex items-center justify-between gap-gutter-md py-gutter-xs border-t border-light-outline-variant pt-gutter-md cursor-pointer">
+                  <div class="flex flex-col">
+                    <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Email Itemized Warranty Invoices</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Automatic PDF-free digital receipt listing labor and MRP spare parts.</span>
+                  </div>
+                  <input type="checkbox" checked class="w-5 h-5 rounded-sm border-light-outline text-light-primary focus:ring-light-primary shrink-0">
+                </label>
+
+                <label class="flex items-center justify-between gap-gutter-md py-gutter-xs border-t border-light-outline-variant pt-gutter-md cursor-pointer">
+                  <div class="flex flex-col">
+                    <span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Seasonal Home Maintenance Checkups</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Twice-yearly reminders for monsoon drain checks and electrical earthing.</span>
+                  </div>
+                  <input type="checkbox" class="w-5 h-5 rounded-sm border-light-outline text-light-primary focus:ring-light-primary shrink-0">
+                </label>
+              </div>
+
+              <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Default Post-Job Payment Method</span>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                  <label class="rounded border border-light-primary bg-light-surface-container-low p-gutter-md flex items-center gap-gutter-sm cursor-pointer">
+                    <input type="radio" name="pay-method" checked class="text-light-primary focus:ring-light-primary">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">UPI on Completion</span>
+                  </label>
+                  <label class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center gap-gutter-sm cursor-pointer">
+                    <input type="radio" name="pay-method" class="text-light-primary focus:ring-light-primary">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Cash on Completion</span>
+                  </label>
+                  <label class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center gap-gutter-sm cursor-pointer">
+                    <input type="radio" name="pay-method" class="text-light-primary focus:ring-light-primary">
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Card •••• 4821</span>
+                  </label>
+                </div>
+              </div>
+            </section>
+
+            <!-- Account Actions (Isolated at Bottom) -->
+            <section class="rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Account Security &amp; Closure</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Deleting your account removes saved addresses and active warranty reminders.</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+                <button type="button" onclick="showDeleteNotice()" class="px-gutter-md py-2 rounded border border-light-error text-light-error bg-light-surface-container-lowest font-body text-label-lg hover:bg-light-error-container hover:text-light-on-error-container transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Delete Account</span>
+                </button>
+              </div>
+            </section>
+            <p id="delete-notice" class="hidden font-body text-body-md text-light-error" hidden>To close your account while active 90-day warranties remain, please call dispatch at +91 98204 51290.</p>
+
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Shiv HomeService</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Plumbing, Electrical &amp; Carpentry · Mon–Sun, 7:30 AM – 9:00 PM</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="../home-catalog/HomeAndServiceCatalog.html#catalog" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">Rate Card</a>
+          <a href="../home-catalog/HomeAndServiceCatalog.html#trades" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">Trades</a>
+          <a href="../home-catalog/HomeAndServiceCatalog.html#crew" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">Technicians</a>
+          <a href="../home-catalog/HomeAndServiceCatalog.html#warranty" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface">90-Day Warranty</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function saveProfile(e) {
+      e.preventDefault();
+      var pill = document.getElementById('profile-saved-pill');
+      pill.removeAttribute('hidden');
+      pill.classList.remove('hidden');
+    }
+
+    function toggleAddAddress() {
+      var form = document.getElementById('add-address-form');
+      if (form.hasAttribute('hidden')) {
+        form.removeAttribute('hidden');
+        form.classList.remove('hidden');
+      } else {
+        form.setAttribute('hidden', '');
+        form.classList.add('hidden');
+      }
+    }
+
+    function highlightAddress(radio) {
+      document.querySelectorAll('.address-card').forEach(function (card) {
+        if (card.contains(radio)) {
+          card.classList.add('border-light-primary', 'bg-light-surface-container-low');
+          card.classList.remove('border-light-outline-variant', 'bg-light-surface-container-lowest');
+        } else {
+          card.classList.remove('border-light-primary', 'bg-light-surface-container-low');
+          card.classList.add('border-light-outline-variant', 'bg-light-surface-container-lowest');
+        }
+      });
+    }
+
+    function saveNewAddress(e) {
+      e.preventDefault();
+      var label = document.getElementById('new-addr-label').value;
+      var line = document.getElementById('new-addr-line').value;
+      var list = document.getElementById('address-list');
+      var el = document.createElement('label');
+      el.className = 'address-card rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-start gap-gutter-sm cursor-pointer hover:border-light-outline';
+      el.innerHTML =
+        '<input type="radio" name="default-address" onchange="highlightAddress(this)" class="mt-1 text-light-primary focus:ring-light-primary">' +
+        '<div class="flex flex-col gap-gutter-xs">' +
+        '<span data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface"></span>' +
+        '<span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant"></span>' +
+        '</div>';
+      el.querySelector('[data-design-text-token="title-md"]').textContent = label;
+      el.querySelector('[data-design-text-token="body-md"]').textContent = line;
+      list.appendChild(el);
+      document.getElementById('new-addr-label').value = '';
+      document.getElementById('new-addr-line').value = '';
+      toggleAddAddress();
+    }
+
+    function showDeleteNotice() {
+      var notice = document.getElementById('delete-notice');
+      notice.removeAttribute('hidden');
+      notice.classList.remove('hidden');
+    }
+  </script>
+
+
+</body></html>

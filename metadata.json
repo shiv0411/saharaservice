@@ -1,0 +1,6 @@
+{
+  "name": "Shiv HomeService",
+  "description": "Plumbing, electrical, and carpentry home services with upfront pricing, instant slot booking, verified technicians, and account settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
